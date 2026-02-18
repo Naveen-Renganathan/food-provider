@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Provider Dashboard - Share Plate</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-leaf"></i>
+                <span>Share Plate</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#dashboard" class="nav-link active">Dashboard</a>
+                <a href="#log-food" class="nav-link">Log Food</a>
+                <a href="#history" class="nav-link">History</a>
+                <a href="#analytics" class="nav-link">Analytics</a>
+            </div>
+            <div class="nav-profile">
+                <div class="profile-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <span class="profile-name">Hotel Grand</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Transform</span> Food Waste
+                    <br>Into <span class="gradient-text">Community Care</span>
+                </h1>
+                <p class="hero-subtitle">Share your surplus food with NGOs and make a positive impact on your community</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">1,247</span>
+                        <span class="stat-label">Meals Donated</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">23</span>
+                        <span class="stat-label">NGOs Helped</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">89%</span>
+                        <span class="stat-label">Waste Reduced</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-utensils"></i>
+                        <span>Fresh Meals</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-heart"></i>
+                        <span>Community Love</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-recycle"></i>
+                        <span>Zero Waste</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions">
+        <div class="container">
+            <h2 class="section-title">Quick Actions</h2>
+            <div class="actions-grid">
+                <div class="action-card" data-action="log-food">
+                    <div class="action-icon">
+                        <i class="fas fa-plus-circle"></i>
+                    </div>
+                    <h3>Log Surplus Food</h3>
+                    <p>Register your leftover food for donation</p>
+                    <div class="action-button">
+                        <span>Add Food</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="action-card" data-action="schedule">
+                    <div class="action-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Schedule Pickup</h3>
+                    <p>Set convenient pickup times for NGOs</p>
+                    <div class="action-button">
+                        <span>Schedule</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="action-card" data-action="track">
+                    <div class="action-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Track Donations</h3>
+                    <p>Monitor your food donation history</p>
+                    <div class="action-button">
+                        <span>Track</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Logging Form -->
+    <section class="food-logging" id="log-food">
+        <div class="container">
+            <div class="form-header">
+                <h2 class="section-title">Log Your Surplus Food</h2>
+                <p class="section-subtitle">Help us connect your surplus with those in need</p>
+            </div>
+            
+            <form class="food-form" id="foodForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="foodType">Food Type</label>
+                        <select id="foodType" name="foodType" required>
+                            <option value="">Select food type</option>
+                            <option value="cooked-meals">Cooked Meals</option>
+                            <option value="raw-ingredients">Raw Ingredients</option>
+                            <option value="fruits-vegetables">Fruits & Vegetables</option>
+                            <option value="dairy-products">Dairy Products</option>
+                            <option value="packaged-food">Packaged Food</option>
+                            <option value="beverages">Beverages</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Estimated Quantity</label>
+                        <input type="text" id="quantity" name="quantity" placeholder="e.g., 50 plates, 10 kg" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Food Description</label>
+                    <textarea id="description" name="description" placeholder="Describe the food items, ingredients, etc." rows="4"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiryTime">Best Before (Hours)</label>
+                        <select id="expiryTime" name="expiryTime" required>
+                            <option value="">Select timeframe</option>
+                            <option value="2">2 hours</option>
+                            <option value="4">4 hours</option>
+                            <option value="6">6 hours</option>
+                            <option value="12">12 hours</option>
+                            <option value="24">24 hours</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pickupTime">Preferred Pickup Time</label>
+                        <input type="time" id="pickupTime" name="pickupTime" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="foodImage">Food Image</label>
+                    <div class="file-upload-area" id="fileUploadArea">
+                        <input type="file" id="foodImage" name="foodImage" accept="image/*" hidden>
+                        <div class="upload-content">
+                            <i class="fas fa-camera"></i>
+                            <span>Click to upload food image</span>
+                            <small>Supports JPG, PNG, WebP</small>
+                        </div>
+                        <div class="image-preview" id="imagePreview"></div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="specialNotes">Special Notes</label>
+                    <textarea id="specialNotes" name="specialNotes" placeholder="Any special instructions or requirements..." rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-heart"></i>
+                    <span>Share Food & Spread Love</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Recent Donations -->
+    <section class="recent-donations">
+        <div class="container">
+            <h2 class="section-title">Recent Donations</h2>
+            <div class="donations-grid">
+                <div class="donation-card">
+                    <div class="donation-header">
+                        <div class="donation-status status-completed">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Completed</span>
+                        </div>
+                        <div class="donation-date">2 hours ago</div>
+                    </div>
+                    <div class="donation-content">
+                        <h3>Mixed Vegetable Curry</h3>
+                        <p>Picked up by: <strong>Hope Foundation</strong></p>
+                        <div class="donation-stats">
+                            <span class="stat">45 Plates</span>
+                            <span class="stat">3 NGOs Notified</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="donation-card">
+                    <div class="donation-header">
+                        <div class="donation-status status-pending">
+                            <i class="fas fa-clock"></i>
+                            <span>Pending</span>
+                        </div>
+                        <div class="donation-date">30 mins ago</div>
+                    </div>
+                    <div class="donation-content">
+                        <h3>Fresh Bread & Pastries</h3>
+                        <p>Awaiting pickup confirmation</p>
+                        <div class="donation-stats">
+                            <span class="stat">20 Items</span>
+                            <span class="stat">5 NGOs Notified</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="donation-card">
+                    <div class="donation-header">
+                        <div class="donation-status status-confirmed">
+                            <i class="fas fa-handshake"></i>
+                            <span>Confirmed</span>
+                        </div>
+                        <div class="donation-date">1 hour ago</div>
+                    </div>
+                    <div class="donation-content">
+                        <h3>Rice & Dal Combo</h3>
+                        <p>Pickup by: <strong>Seva Trust</strong> at 6:00 PM</p>
+                        <div class="donation-stats">
+                            <span class="stat">60 Plates</span>
+                            <span class="stat">ETA: 2 hours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <h2 class="section-title">Your Impact This Month</h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="impact-content">
+                        <h3>342</h3>
+                        <p>Meals Donated</p>
+                    </div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="impact-content">
+                        <h3>156</h3>
+                        <p>People Fed</p>
+                    </div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="impact-content">
+                        <h3>78kg</h3>
+                        <p>Waste Reduced</p>
+                    </div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="impact-content">
+                        <h3>12</h3>
+                        <p>NGOs Helped</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <i class="fas fa-check-circle"></i>
+                <h3>Food Logged Successfully!</h3>
+            </div>
+            <div class="modal-body">
+                <p>Your surplus food has been registered and nearby NGOs have been notified.</p>
+                <p>We'll update you once an NGO confirms the pickup.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" onclick="closeModal()">Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script1.js"></script>
+</body>
+</html>

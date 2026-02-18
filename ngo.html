@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SharePlate - Join as NGO</title>
+    <link rel="stylesheet" href="ngo-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-utensils"></i>
+                <span>SharePlate</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#registration">Join Us</a></li>
+            </ul>
+            <div class="nav-auth">
+                <button class="btn-login" onclick="openLoginModal()">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Login
+                </button>
+                <a href="food-provider.html" class="btn-provider">
+                    <i class="fas fa-building"></i>
+                    For Providers
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="floating-elements">
+                <div class="floating-heart">❤️</div>
+                <div class="floating-hands">🤝</div>
+                <div class="floating-bowl">🍲</div>
+                <div class="floating-charity">🏠</div>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>NGO Portal</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Become a</span>
+                    <span class="title-highlight">Bridge of Hope</span>
+                    <span class="title-line">in Your Community</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Join SharePlate's network of compassionate NGOs and help transform surplus food into meals of hope. Together, we can end hunger one meal at a time.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 data-count="50000">0</h3>
+                            <p>Meals Distributed</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 data-count="150">0</h3>
+                            <p>Partner NGOs</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 data-count="25000">0</h3>
+                            <p>Lives Impacted</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('registration')">
+                        <i class="fas fa-rocket"></i>
+                        <span>Join Our Mission</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                    <button class="btn-secondary" onclick="playVideo()">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Impact Story</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="impact-circle">
+                    <div class="circle-content">
+                        <i class="fas fa-globe"></i>
+                        <span>Making Impact</span>
+                    </div>
+                </div>
+                <div class="feature-cards">
+                    <div class="feature-card card-1">
+                        <i class="fas fa-bell"></i>
+                        <h4>Real-time Alerts</h4>
+                        <p>Get instant notifications</p>
+                    </div>
+                    <div class="feature-card card-2">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location Based</h4>
+                        <p>Food near your area</p>
+                    </div>
+                    <div class="feature-card card-3">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Track Impact</h4>
+                        <p>Measure your difference</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+            <div class="scroll-text">Scroll to explore</div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Services</span>
+                <h2>Everything You Need to Make a Difference</h2>
+                <p>Comprehensive tools and support to maximize your impact in fighting food waste and hunger</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bell"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Smart Notifications</h3>
+                    <p>Receive real-time alerts about available food in your service area with detailed information about quantity, type, and pickup requirements.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Push notifications</li>
+                        <li><i class="fas fa-check"></i> Email alerts</li>
+                        <li><i class="fas fa-check"></i> SMS updates</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Geographic Matching</h3>
+                    <p>Advanced location-based matching connects you with food providers in your operational radius, optimizing pickup efficiency.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Custom service radius</li>
+                        <li><i class="fas fa-check"></i> Route optimization</li>
+                        <li><i class="fas fa-check"></i> Distance calculator</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-check"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Pickup Scheduling</h3>
+                    <p>Streamlined scheduling system allows you to plan pickups efficiently, coordinate with your team, and never miss an opportunity.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Calendar integration</li>
+                        <li><i class="fas fa-check"></i> Team coordination</li>
+                        <li><i class="fas fa-check"></i> Reminder system</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Impact Analytics</h3>
+                    <p>Comprehensive dashboard to track your organization's impact with detailed reports on meals distributed and lives touched.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Performance metrics</li>
+                        <li><i class="fas fa-check"></i> Impact reports</li>
+                        <li><i class="fas fa-check"></i> Growth tracking</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Team Management</h3>
+                    <p>Manage your volunteers and staff efficiently with role-based access, task assignment, and performance tracking.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Role management</li>
+                        <li><i class="fas fa-check"></i> Task assignment</li>
+                        <li><i class="fas fa-check"></i> Performance tracking</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3>Community Support</h3>
+                    <p>24/7 support system with dedicated community managers, training resources, and peer-to-peer networking opportunities.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> 24/7 support</li>
+                        <li><i class="fas fa-check"></i> Training resources</li>
+                        <li><i class="fas fa-check"></i> Peer networking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact">
+        <div class="impact-bg"></div>
+        <div class="container">
+            <div class="impact-content">
+                <div class="impact-text">
+                    <span class="section-badge light">Real Impact</span>
+                    <h2>Stories That Inspire Change</h2>
+                    <p>Every meal distributed through SharePlate represents hope, dignity, and community care. See how our partner NGOs are transforming lives across the nation.</p>
+                    
+                    <div class="impact-metrics">
+                        <div class="metric">
+                            <div class="metric-icon">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <div class="metric-data">
+                                <h3 data-count="75">0%</h3>
+                                <p>Food Waste Reduction</p>
+                            </div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="metric-data">
+                                <h3 data-count="15">0</h3>
+                                <p>Minutes Average Response</p>
+                            </div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="metric-data">
+                                <h3 data-count="98">0%</h3>
+                                <p>NGO Satisfaction Rate</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"SharePlate has revolutionized how we rescue food. We've been able to help 3x more families since joining their platform."</p>
+                            <div class="testimonial-author">
+                                <strong>— Sarah Chen, Hope Foundation</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="impact-visual">
+                    <div class="impact-cards">
+                        <div class="impact-card card-primary">
+                            <h3>Community Kitchen</h3>
+                            <p>Serves 200+ daily</p>
+                            <div class="card-icon">🍲</div>
+                        </div>
+                        <div class="impact-card card-secondary">
+                            <h3>Shelter Support</h3>
+                            <p>15 shelters covered</p>
+                            <div class="card-icon">🏠</div>
+                        </div>
+                        <div class="impact-card card-tertiary">
+                            <h3>Mobile Distribution</h3>
+                            <p>Street outreach program</p>
+                            <div class="card-icon">🚚</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration" class="registration">
+        <div class="container">
+            <div class="registration-content">
+                <div class="registration-info">
+                    <span class="section-badge">Join Today</span>
+                    <h2>Ready to Make a Difference?</h2>
+                    <p>Complete your NGO registration in minutes and start receiving food alerts in your area immediately.</p>
+                    
+                    <div class="registration-benefits">
+                        <div class="benefit">
+                            <i class="fas fa-zap"></i>
+                            <span>Instant activation after verification</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure and compliant platform</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-users"></i>
+                            <span>Join 150+ trusted NGO partners</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-headset"></i>
+                            <span>Dedicated support and training</span>
+                        </div>
+                    </div>
+
+                    <div class="process-steps">
+                        <h3>How it works:</h3>
+                        <div class="steps">
+                            <div class="step">
+                                <span class="step-number">1</span>
+                                <span>Register your NGO</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">2</span>
+                                <span>Verify credentials</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">3</span>
+                                <span>Start receiving alerts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="registration-form">
+                    <form class="ngo-form">
+                        <h3>NGO Registration</h3>
+                        <p>All fields are required for verification</p>
+
+                        <div class="form-section">
+                            <h4><i class="fas fa-building"></i> Organization Details</h4>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>NGO Name</label>
+                                    <input type="text" name="ngoName" placeholder="Enter your NGO name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Registration Number</label>
+                                    <input type="text" name="registrationNumber" placeholder="Legal registration number" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Established Year</label>
+                                    <input type="number" name="establishedYear" placeholder="YYYY" min="1900" max="2024" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>NGO Type</label>
+                                    <select name="ngoType" required>
+                                        <option value="">Select type</option>
+                                        <option value="charity">Charitable Trust</option>
+                                        <option value="society">Society</option>
+                                        <option value="foundation">Foundation</option>
+                                        <option value="section8">Section 8 Company</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h4><i class="fas fa-user-tie"></i> Primary Contact</h4>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Contact Person</label>
+                                    <input type="text" name="contactPerson" placeholder="Full name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Designation</label>
+                                    <input type="text" name="designation" placeholder="Position/Title" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Email Address</label>
+                                    <input type="email" name="email" placeholder="contact@ngo.org" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h4><i class="fas fa-map-marker-alt"></i> Location & Service Area</h4>
+                            <div class="form-group">
+                                <label>Complete Address</label>
+                                <textarea name="address" placeholder="Enter complete address including pin code" rows="3" required></textarea>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>City</label>
+                                    <input type="text" name="city" placeholder="City name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>State</label>
+                                    <select name="state" required>
+                                        <option value="">Select State</option>
+                                        <option value="maharashtra">Maharashtra</option>
+                                        <option value="delhi">Delhi</option>
+                                        <option value="karnataka">Karnataka</option>
+                                        <option value="gujarat">Gujarat</option>
+                                        <option value="rajasthan">Rajasthan</option>
+                                        <option value="uttar-pradesh">Uttar Pradesh</option>
+                                        <!-- Add more states -->
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Service Radius (km)</label>
+                                    <select name="serviceRadius" required>
+                                        <option value="5">Within 5 km</option>
+                                        <option value="10">Within 10 km</option>
+                                        <option value="15">Within 15 km</option>
+                                        <option value="25">Within 25 km</option>
+                                        <option value="50">Within 50 km</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Pin Code</label>
+                                    <input type="text" name="pinCode" placeholder="123456" pattern="[0-9]{6}" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h4><i class="fas fa-heart"></i> Operations & Capacity</h4>
+                            <div class="form-group">
+                                <label>Primary Focus Areas</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="focusAreas" value="hunger-relief">
+                                        <span class="checkmark"></span>
+                                        Hunger Relief
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="focusAreas" value="homeless-support">
+                                        <span class="checkmark"></span>
+                                        Homeless Support
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="focusAreas" value="child-welfare">
+                                        <span class="checkmark"></span>
+                                        Child Welfare
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="focusAreas" value="elderly-care">
+                                        <span class="checkmark"></span>
+                                        Elderly Care
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="focusAreas" value="disaster-relief">
+                                        <span class="checkmark"></span>
+                                        Disaster Relief
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="focusAreas" value="community-kitchens">
+                                        <span class="checkmark"></span>
+                                        Community Kitchens
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Daily Meal Capacity</label>
+                                    <select name="mealCapacity" required>
+                                        <option value="">Select capacity</option>
+                                        <option value="50">Up to 50 meals</option>
+                                        <option value="100">50-100 meals</option>
+                                        <option value="200">100-200 meals</option>
+                                        <option value="500">200-500 meals</option>
+                                        <option value="1000">500+ meals</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Volunteers/Staff Count</label>
+                                    <input type="number" name="staffCount" placeholder="Number of people" min="1" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Pickup Availability</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="availability" value="morning">
+                                            <span class="checkmark"></span>
+                                            Morning (6AM-12PM)
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="availability" value="afternoon">
+                                            <span class="checkmark"></span>
+                                            Afternoon (12PM-6PM)
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="availability" value="evening">
+                                            <span class="checkmark"></span>
+                                            Evening (6PM-10PM)
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="availability" value="emergency">
+                                            <span class="checkmark"></span>
+                                            Emergency (24/7)
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h4><i class="fas fa-file-upload"></i> Documentation</h4>
+                            <div class="file-upload-grid">
+                                <div class="file-upload">
+                                    <label>Registration Certificate</label>
+                                    <div class="file-upload-area">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <p>Upload PDF/Image</p>
+                                        <input type="file" name="registrationCert" accept=".pdf,.jpg,.jpeg,.png" required>
+                                    </div>
+                                </div>
+                                <div class="file-upload">
+                                    <label>Tax Exemption Certificate (80G)</label>
+                                    <div class="file-upload-area">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <p>Upload PDF/Image</p>
+                                        <input type="file" name="taxCert" accept=".pdf,.jpg,.jpeg,.png">
+                                    </div>
+                                </div>
+                                <div class="file-upload">
+                                    <label>ID Proof of Contact Person</label>
+                                    <div class="file-upload-area">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <p>Upload PDF/Image</p>
+                                        <input type="file" name="idProof" accept=".pdf,.jpg,.jpeg,.png" required>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <div class="form-group">
+                                <label class="checkbox-label terms">
+                                    <input type="checkbox" name="terms" required>
+                                    <span class="checkmark"></span>
+                                    I agree to SharePlate's <a href="#" target="_blank">Terms of Service</a> and <a href="#" target="_blank">Privacy Policy</a>
+                                </label>
+                            </div>
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    Subscribe to updates and impact stories
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Submit Registration</span>
+                            <div class="btn-loading">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                Processing...
+                            </div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>SharePlate</span>
+                    </div>
+                    <p>Connecting surplus food with hungry hearts, creating a world without waste and hunger.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>For NGOs</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#impact">Impact Stories</a></li>
+                        <li><a href="#registration">Registration</a></li>
+                        <li><a href="#">Support Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Training Materials</a></li>
+                        <li><a href="#">Best Practices</a></li>
+                        <li><a href="#">Community Forum</a></li>
+                        <li><a href="#">API Documentation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Support</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>ngo-support@shareplate.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 98765 43210</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Emergency Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SharePlate. All rights reserved. | Made with ❤️ for humanity</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <h2>NGO Login</h2>
+            <form>
+                <div class="form-group">
+                    <input type="email" placeholder="NGO Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="form-options">
+                    <label>
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn-primary">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Login to Dashboard
+                </button>
+            </form>
+            <p>New NGO? <a href="#registration" onclick="closeModal('loginModal'); scrollToSection('registration')">Register here</a></p>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content success-modal">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Registration Submitted!</h2>
+            <p>Thank you for joining SharePlate! We'll verify your documents and activate your account within 24-48 hours.</p>
+            <div class="success-info">
+                <div class="info-item">
+                    <i class="fas fa-email"></i>
+                    <span>Check your email for confirmation</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <span>Our team may call for verification</span>
+                </div>
+            </div>
+            <button class="btn-primary" onclick="closeModal('successModal')">
+                <i class="fas fa-home"></i>
+                Back to Home
+            </button>
+        </div>
+    </div>
+
+    <script src="ngo-script.js"></script>
+</body>
+</html>
